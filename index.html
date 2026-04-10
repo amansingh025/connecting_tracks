@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connecting Tracks - IT Services & Consultancy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --primary: #153359;
+            --white: #FFFFFF;
+        }
+        
+        .primary-bg {
+            background-color: var(--primary);
+        }
+        
+        .primary-text {
+            color: var(--primary);
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary) 0%, #1a4471 100%);
+            min-height: 600px;
+        }
+        
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(21, 51, 89, 0.2);
+        }
+        
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full primary-bg shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-3">
+                    <img src="logo.png" alt="Connecting Tracks Logo" class="h-12 w-auto">
+                    <h1 class="text-white text-xl font-bold hidden sm:block">Connecting Tracks</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-white hover:text-gray-200">Home</a>
+                    <a href="#about" class="nav-link text-white hover:text-gray-200">About</a>
+                    <a href="#services" class="nav-link text-white hover:text-gray-200">Services</a>
+                    <a href="#blog" class="nav-link text-white hover:text-gray-200">Blog</a>
+                    <a href="#contact" class="nav-link text-white hover:text-gray-200">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#home" class="block text-white py-2 hover:text-gray-200">Home</a>
+                <a href="#about" class="block text-white py-2 hover:text-gray-200">About</a>
+                <a href="#services" class="block text-white py-2 hover:text-gray-200">Services</a>
+                <a href="#blog" class="block text-white py-2 hover:text-gray-200">Blog</a>
+                <a href="#contact" class="block text-white py-2 hover:text-gray-200">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section flex items-center justify-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20 text-center">
+            <h2 class="text-white text-5xl md:text-6xl font-bold mb-6">Smart Solutions for Modern Business</h2>
+            <p class="text-gray-100 text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Transform your vision into tangible success with our cutting-edge IT, consultancy, and design solutions</p>
+            <a href="#contact" class="inline-block bg-white primary-text px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100 transition">Get Started</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold primary-text text-center mb-12">About Connecting Tracks</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Connecting Tracks is a dynamic IT and consultancy firm dedicated to transforming visions into tangible successes. Founded with a passion for seamless connectivity—much like the vital rail tracks linking Eastern India's bustling hubs—we specialize in cutting-edge solutions that propel businesses forward in a digital world.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Our core expertise spans IT & Consultancy, where we deliver strategic guidance to optimize operations, streamline processes, and drive growth. From bespoke software architectures to data analytics and cybersecurity frameworks, our consultants empower enterprises with actionable insights.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="primary-bg text-white p-4 rounded-lg">
+                            <p class="text-3xl font-bold">50+</p>
+                            <p class="text-sm">Certified Professionals</p>
+                        </div>
+                        <div class="primary-bg text-white p-4 rounded-lg">
+                            <p class="text-3xl font-bold">200+</p>
+                            <p class="text-sm">Projects Delivered</p>
+                        </div>
+                        <div class="primary-bg text-white p-4 rounded-lg">
+                            <p class="text-3xl font-bold">98%</p>
+                            <p class="text-sm">Client Satisfaction</p>
+                        </div>
+                        <div class="primary-bg text-white p-4 rounded-lg">
+                            <p class="text-3xl font-bold">24/7</p>
+                            <p class="text-sm">Customer Support</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-lg p-8 h-full flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="primary-bg text-white rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <p class="text-gray-700 text-lg font-semibold">Digital Excellence & Innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold primary-text text-center mb-4">Our Services</h2>
+            <p class="text-gray-600 text-center text-lg mb-12 max-w-2xl mx-auto">Comprehensive solutions tailored to transform your business</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Web Design -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">Web Design</h3>
+                    <p class="text-gray-600 mb-6">Web design focuses on visual appearance and usability, creating beautiful, responsive, and user-centric websites that captivate and convert your audience.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ UI/UX Design</li>
+                        <li>✓ Responsive Layouts</li>
+                        <li>✓ Modern Aesthetics</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Construction Design -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">Construction Design (2D/3D)</h3>
+                    <p class="text-gray-600 mb-6">Create precise architectural blueprints and immersive 3D models using AutoCAD, Revit, and Blender for residential, commercial, and infrastructure projects.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ 2D Floor Plans</li>
+                        <li>✓ 3D Modeling</li>
+                        <li>✓ Structural Analysis</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Digital Marketing -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">Digital Marketing</h3>
+                    <p class="text-gray-600 mb-6">Promote your products and services through comprehensive digital channels including SEO, content marketing, PPC, and email campaigns.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ SEO Optimization</li>
+                        <li>✓ Content Marketing</li>
+                        <li>✓ Social Media & PPC</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: Client Management -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.856-1.487M15 10a3 3 0 11-6 0 3 3 0 016 0zM4 20h.01v.01H4V20zm16 .5a.5.5 0 11-1 0 .5.5 0 011 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">Client Management</h3>
+                    <p class="text-gray-600 mb-6">Serve as the bridge between your company and customers, building long-term relationships and ensuring project success through strategic communication.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ Account Management</li>
+                        <li>✓ Relationship Building</li>
+                        <li>✓ Issue Resolution</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5: Event Management -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">Event Management</h3>
+                    <p class="text-gray-600 mb-6">Execute flawless events from planning and budgeting to coordination and live execution, covering everything from corporate conferences to specialized gatherings.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ Planning & Budgeting</li>
+                        <li>✓ Vendor Coordination</li>
+                        <li>✓ Live Execution</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6: IT & Consultancy -->
+                <div class="service-card bg-white border-2 border-gray-100 rounded-lg p-8">
+                    <div class="primary-bg text-white rounded-full w-16 h-16 flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold primary-text mb-4">IT & Consultancy</h3>
+                    <p class="text-gray-600 mb-6">Strategic IT guidance combining local market expertise with global best practices for software architecture, data analytics, and cybersecurity frameworks.</p>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>✓ Software Design</li>
+                        <li>✓ Data Analytics</li>
+                        <li>✓ Cybersecurity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold primary-text text-center mb-4">Latest Articles</h2>
+            <p class="text-gray-600 text-center text-lg mb-12 max-w-2xl mx-auto">Stay updated with insights and trends in technology and business</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <article class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="primary-bg h-48 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C6.5 6.253 2 10.998 2 17s4.5 10.747 10 10.747c5.5 0 10-4.998 10-10.747 0-6.002-4.5-10.747-10-10.747z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold primary-text mb-3">The Future of Web Design</h3>
+                        <p class="text-gray-600 mb-4">Exploring emerging trends in responsive design, AI-driven interfaces, and user experience optimization.</p>
+                        <span class="text-sm primary-text font-semibold cursor-pointer hover:underline">Read More →</span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="primary-bg h-48 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold primary-text mb-3">Cybersecurity Best Practices for SMEs</h3>
+                        <p class="text-gray-600 mb-4">Essential security measures and strategies to protect your business from evolving cyber threats.</p>
+                        <span class="text-sm primary-text font-semibold cursor-pointer hover:underline">Read More →</span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="primary-bg h-48 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold primary-text mb-3">Digital Marketing ROI Strategies</h3>
+                        <p class="text-gray-600 mb-4">Maximize your marketing budget with data-driven strategies and analytics-backed campaign optimization.</p>
+                        <span class="text-sm primary-text font-semibold cursor-pointer hover:underline">Read More →</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-20 primary-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-white text-center mb-4">Get In Touch</h2>
+            <p class="text-gray-100 text-center text-lg mb-12">Let's connect your tracks to success</p>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-white rounded-lg p-8">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                            <input type="tel" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Service Interested In</label>
+                            <select required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                                <option value="">Select a service</option>
+                                <option value="Web Design">Web Design</option>
+                                <option value="Construction Design">Construction Design</option>
+                                <option value="Digital Marketing">Digital Marketing</option>
+                                <option value="Client Management">Client Management</option>
+                                <option value="Event Management">Event Management</option>
+                                <option value="IT Consultancy">IT & Consultancy</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea required rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full primary-bg text-white font-bold py-3 rounded-lg hover:opacity-90 transition">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="text-white">
+                    <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                    
+                    <div class="mb-8">
+                        <h4 class="text-lg font-semibold mb-2">Email</h4>
+                        <a href="mailto:connectingtracks05@gmail.com" class="text-gray-100 hover:text-white transition">connectingtracks05@gmail.com</a>
+                    </div>
+
+                    <div class="mb-8">
+                        <h4 class="text-lg font-semibold mb-2">Phone</h4>
+                        <a href="tel:6296370384" class="text-gray-100 hover:text-white transition">+91 62963 70384</a>
+                    </div>
+
+                    <div class="mb-8">
+                        <h4 class="text-lg font-semibold mb-2">Services</h4>
+                        <ul class="text-gray-100 space-y-2">
+                            <li>• Web Design & Development</li>
+                            <li>• Construction Design (2D/3D)</li>
+                            <li>• Digital Marketing Services</li>
+                            <li>• Client Management</li>
+                            <li>• Event Management</li>
+                            <li>• IT & Consultancy</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white bg-opacity-10 rounded-lg p-4 backdrop-blur">
+                        <p class="text-sm text-gray-100">Our team is available 24/7 to assist with your inquiries and project needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="primary-bg text-white py-8 border-t">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="logo.png" alt="Connecting Tracks Logo" class="h-8 w-auto">
+                        <h4 class="font-bold">Connecting Tracks</h4>
+                    </div>
+                    <p class="text-gray-300 text-sm">Smart Solutions for Modern Business</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="text-gray-300 text-sm space-y-2">
+                        <li><a href="#services" class="hover:text-white">Web Design</a></li>
+                        <li><a href="#services" class="hover:text-white">Construction Design</a></li>
+                        <li><a href="#services" class="hover:text-white">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="text-gray-300 text-sm space-y-2">
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#blog" class="hover:text-white">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <ul class="text-gray-300 text-sm space-y-2">
+                        <li><a href="mailto:connectingtracks05@gmail.com" class="hover:text-white">Email</a></li>
+                        <li><a href="tel:6296370384" class="hover:text-white">Phone</a></li>
+                        <li><a href="#contact" class="hover:text-white">Get Quote</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-300 text-sm">
+                <p>&copy; 2026 Connecting Tracks. All rights reserved. | Transforming Visions into Tangible Success</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form Submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const name = contactForm.querySelector('input[type="text"]').value;
+            const email = contactForm.querySelector('input[type="email"]').value;
+            const phone = contactForm.querySelector('input[type="tel"]').value;
+            const service = contactForm.querySelector('select').value;
+            const message = contactForm.querySelector('textarea').value;
+            
+            // Create mailto link with pre-filled subject and body
+            const subject = `New Inquiry from ${name} - ${service}`;
+            const body = `Hello,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nMessage:\n${message}`;
+            
+            window.location.href = `mailto:connectingtracks05@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            alert('Thank you for your inquiry! Please complete the email that opens.');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
